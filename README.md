@@ -1,16 +1,36 @@
-# weatherapp
+# Weather App — Flutter
 
-A new Flutter project.
+A Flutter weather application configured to use the Open-Meteo weather service. The package configuration includes Riverpod for state management, HTTP for network requests, SVG support, and animated text.
 
-## Getting Started
+## Features and Architecture
+- Weather data integration configured around Open-Meteo
+- Riverpod-based state management
+- HTTP networking
+- SVG icon assets and animated text presentation
 
-This project is a starting point for a Flutter application.
+## Technology
+- Flutter and Dart
+- Riverpod
+- HTTP
+- Open-Meteo API
+- flutter_svg and animated_text_kit
 
-A few resources to get you started if this is your first Flutter project:
+## Setup
+```bash
+git clone https://github.com/nurul-00/weather_app.git
+cd weather_app
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Assets
+The app declares `assets/icons/` in `pubspec.yaml`. Keep required icon assets in that directory.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Quality Checks
+```bash
+flutter analyze
+flutter test
+```
+
+## API and Attribution
+Review the current source for the exact Open-Meteo endpoints and attribution requirements. Do not add private API keys to source control. No license is currently specified.
